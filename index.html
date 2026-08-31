@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="SupportIQ AI — AI-powered customer support platform prototype.">
+  <title>SupportIQ AI — AI-Powered Customer Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <section id="landing" class="landing-page">
+    <header class="landing-nav">
+      <a class="brand" href="#landing" data-scroll="landing"><span class="brand-mark">S</span><span>SupportIQ <b>AI</b></span></a>
+      <nav class="landing-links" aria-label="Main navigation">
+        <a href="#platform" data-scroll="platform">Platform</a>
+        <a href="#pricing" data-scroll="pricing">Pricing</a>
+        <a href="#faq" data-scroll="faq">FAQ</a>
+      </nav>
+      <button class="btn btn-dark" id="heroDemoBtn">View live demo</button>
+    </header>
+
+    <main>
+      <section class="hero section-pad" id="platform">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> AI support operations, reimagined</div>
+          <h1>AI CUSTOMER SUPPORT,<br><em>BUILT TO RESOLVE MORE.</em></h1>
+          <p>SupportIQ AI understands customer questions, finds the right information and resolves repetitive support requests automatically.</p>
+          <div class="hero-actions">
+            <button class="btn btn-dark btn-lg" id="startSupportBtn">Start AI support <span>↗</span></button>
+            <button class="btn btn-ghost btn-lg" id="heroDemoBtn2">View live demo <span>▶</span></button>
+          </div>
+          <div class="hero-proof"><span>98.6%</span> answer accuracy <i></i><span>18 sec</span> avg. response</div>
+        </div>
+        <div class="hero-product">
+          <div class="window chrome">
+            <div class="window-top"><span class="window-dots">● ● ●</span><span>supportiq.ai / inbox</span><span>⌘ K</span></div>
+            <div class="mini-layout">
+              <aside class="mini-side">
+                <div class="mini-logo">S</div>
+                <span class="mini-active">▦</span><span>◉</span><span>✦</span><span>□</span><span>◎</span>
+              </aside>
+              <div class="mini-main">
+                <div class="mini-head"><strong>AI Support Inbox</strong><span class="pill green">AI online</span></div>
+                <div class="mini-content">
+                  <div class="mini-convos">
+                    <div class="mini-convo active"><b>Olivia Parker</b><small>Change my subscription?</small><span>AI resolved</span></div>
+                    <div class="mini-convo"><b>James Wilson</b><small>I was charged twice.</small><span class="red">Human required</span></div>
+                    <div class="mini-convo"><b>Sophia Brown</b><small>Where is my order?</small><span>AI resolved</span></div>
+                  </div>
+                  <div class="mini-chat">
+                    <div class="chat-title"><b>James Wilson</b><small>Billing issue · High</small></div>
+                    <div class="bubble customer">I was charged twice for my subscription.</div>
+                    <div class="bubble ai">I’m sorry about that. I found a possible duplicate charge associated with your account. Would you like me to create a billing support request?</div>
+                    <div class="ai-score"><span>AI CONFIDENCE</span><strong>96%</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip"><span>Built for modern support teams</span><b>Northstar</b><b>vercel</b><b>loom</b><b>Linear</b><b>arc</b><b>acme</b></section>
+
+      <section class="split-section section-pad">
+        <div><div class="eyebrow">THE PROBLEM</div><h2>Support should not scale<br>with headcount.</h2></div>
+        <div class="large-copy"><p>Repetitive questions consume agent time. Customers wait for answers. Context gets lost between inboxes, tickets and knowledge bases.</p><p>SupportIQ AI turns that fragmented workflow into one intelligent resolution layer.</p></div>
+      </section>
+
+      <section class="feature-grid section-pad">
+        <article class="feature-card dark"><span class="feature-no">01</span><h3>Understand intent.</h3><p>Detect billing, refunds, account access, shipping and more before a response is generated.</p><div class="feature-ui"><span>INTENT</span><b>Billing Issue</b><small>96% confidence</small></div></article>
+        <article class="feature-card"><span class="feature-no">02</span><h3>Ground every answer.</h3><p>Search approved knowledge sources first so AI responses stay relevant and traceable.</p><div class="feature-ui"><span>3 RELEVANT ARTICLES</span><b>Refund Policy</b><small>97% relevance</small></div></article>
+        <article class="feature-card"><span class="feature-no">03</span><h3>Resolve with confidence.</h3><p>Set thresholds that decide when AI can close a request and when a human should take over.</p><div class="feature-ui"><span>AI RESOLUTION</span><b>72%</b><small>+8.4% this month</small></div></article>
+      </section>
+
+      <section class="workflow-section section-pad">
+        <div class="center-head"><div class="eyebrow">THE RESOLUTION LOOP</div><h2>From question to resolution,<br>without the busywork.</h2></div>
+        <div class="flow-line">
+          <div><span>01</span><b>Customer question</b><small>Message received</small></div><i>→</i>
+          <div><span>02</span><b>Intent detection</b><small>Classify & prioritize</small></div><i>→</i>
+          <div><span>03</span><b>Knowledge search</b><small>Ground the answer</small></div><i>→</i>
+          <div><span>04</span><b>AI response</b><small>Draft resolution</small></div><i>→</i>
+          <div><span>05</span><b>Confidence check</b><small>Resolve or route</small></div>
+        </div>
+      </section>
+
+      <section class="product-preview section-pad">
+        <div class="preview-copy"><div class="eyebrow">HUMAN HANDOFF</div><h2>AI knows when<br>to step aside.</h2><p>Low confidence, sensitive requests and high-value cases can move to a human agent with context intact.</p><button class="text-btn" id="previewEscalate">Try the handoff →</button></div>
+        <div class="handoff-card"><div class="handoff-top"><span class="pill amber">CONFIDENCE BELOW THRESHOLD</span><span>SUP-1042</span></div><div class="handoff-message"><span class="avatar">JW</span><div><b>James Wilson</b><p>“I’ve been waiting three days for my refund. This is getting frustrating.”</p></div></div><div class="handoff-ai"><span>AI RECOMMENDATION</span><b>Escalate to billing team</b><small>Sentiment: Frustrated · Confidence: 61%</small></div><button class="btn btn-dark" id="previewAssign">Escalate to human</button></div>
+      </section>
+
+      <section class="integrations section-pad"><div class="center-head"><div class="eyebrow">INTEGRATIONS</div><h2>Your support stack,<br>connected.</h2></div><div class="integration-row"><span>WhatsApp</span><span>Gmail</span><span>Slack</span><span>Shopify</span><span>Zendesk</span><span>Intercom</span><span>Supabase</span></div></section>
+
+      <section class="pricing section-pad" id="pricing"><div class="center-head"><div class="eyebrow">PRICING</div><h2>Start small. Scale intelligently.</h2></div><div class="price-grid">
+        <article class="price-card"><span>STARTER</span><strong>$99<small>/month</small></strong><p>For small teams automating repetitive support.</p><button class="btn btn-ghost full planBtn" data-plan="Starter">Choose Starter</button><ul><li>2,000 AI conversations</li><li>Knowledge base</li><li>Basic analytics</li><li>Email support</li></ul></article>
+        <article class="price-card featured"><div class="popular">MOST POPULAR</div><span>GROWTH</span><strong>$249<small>/month</small></strong><p>For teams building an AI-first support operation.</p><button class="btn btn-dark full planBtn" data-plan="Growth">Start Growth</button><ul><li>10,000 AI conversations</li><li>Human handoff</li><li>Advanced analytics</li><li>Automations</li></ul></article>
+        <article class="price-card"><span>SCALE</span><strong>Custom</strong><p>For complex support environments and larger teams.</p><button class="btn btn-ghost full planBtn" data-plan="Scale">Talk to sales</button><ul><li>Unlimited workflows</li><li>Custom AI policies</li><li>Priority support</li><li>Enterprise controls</li></ul></article>
+      </div></section>
+
+      <section class="faq section-pad" id="faq"><div class="center-head"><div class="eyebrow">FAQ</div><h2>Questions, answered.</h2></div><div class="faq-list">
+        <button class="faq-item"><span>Does SupportIQ AI connect to my real tools?</span><b>+</b><p>In this prototype, integrations are demo states only. A production version would connect through approved APIs and webhooks.</p></button>
+        <button class="faq-item"><span>How does human handoff work?</span><b>+</b><p>Teams define confidence and policy thresholds. When a conversation falls outside those rules, SupportIQ creates a ticket and routes the conversation with AI context.</p></button>
+        <button class="faq-item"><span>Can I control what the AI answers?</span><b>+</b><p>Yes. Knowledge sources, response style, confidence thresholds and auto-resolution policies are configurable.</p></button>
+      </div></section>
+
+      <section class="final-cta section-pad"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Turn support into<br>a competitive advantage.</h2><button class="btn btn-light btn-lg" id="finalDemoBtn">Open live workspace ↗</button></div></section>
+    </main>
+    <footer><div class="brand"><span class="brand-mark">S</span><span>SupportIQ <b>AI</b></span></div><span>AI-powered customer support · Prototype</span><span>© 2026 SupportIQ AI</span></footer>
+  </section>
+
+  <section id="app" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-brand"><span class="brand-mark">S</span><span>SupportIQ <b>AI</b></span><button id="closeSidebar" class="icon-btn mobile-only">×</button></div>
+      <div class="workspace-mini"><span class="workspace-icon">N</span><div><b>Northstar Labs</b><small>Business workspace</small></div><span>⌄</span></div>
+      <nav class="side-nav" id="sideNav">
+        <button class="nav-item active" data-view="overview"><span>◫</span>Overview</button>
+        <button class="nav-item" data-view="inbox"><span>◉</span>Inbox <i>12</i></button>
+        <button class="nav-item" data-view="assistant"><span>✦</span>AI Assistant</button>
+        <button class="nav-item" data-view="knowledge"><span>▤</span>Knowledge Base</button>
+        <button class="nav-item" data-view="tickets"><span>□</span>Tickets <i>76</i></button>
+        <button class="nav-item" data-view="customers"><span>◎</span>Customers</button>
+        <button class="nav-item" data-view="analytics"><span>◌</span>Analytics</button>
+        <button class="nav-item" data-view="automations"><span>⌘</span>Automations</button>
+        <button class="nav-item" data-view="integrations"><span>⊕</span>Integrations</button>
+        <button class="nav-item" data-view="settings"><span>⚙</span>Settings</button>
+      </nav>
+      <div class="side-bottom"><div class="usage"><span>AI usage</span><b>68%</b><div><i></i></div><small>6,824 / 10,000 conversations</small></div><button class="profile-side"><span class="avatar">DC</span><span><b>Dhruvil Carter</b><small>Admin</small></span><span>···</span></button></div>
+    </aside>
+
+    <main class="app-main">
+      <header class="app-top"><button class="icon-btn mobile-only" id="openSidebar">☰</button><div class="crumb"><span>Workspace</span><b>/</b><strong id="viewTitle">Overview</strong></div><div class="top-actions"><button class="search-btn" id="globalSearchBtn">⌕ <span>Search</span><kbd>⌘ K</kbd></button><button class="icon-btn" id="notifBtn" aria-label="Notifications">♧<i></i></button><div class="top-workspace"><span>N</span><b>Northstar Labs</b>⌄</div><span class="avatar">DC</span></div></header>
+      <div class="view-container" id="viewContainer"></div>
+    </main>
+  </section>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
